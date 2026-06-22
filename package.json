@@ -1,0 +1,31 @@
+{
+  "name": "creo-design-task",
+  "version": "1.0.0",
+  "description": "",
+  "source": "src/index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "parcel",
+    "build": "parcel build --public-url ./"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/BecB24/Creo-Design-Task.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/BecB24/Creo-Design-Task/issues"
+  },
+  "homepage": "https://github.com/BecB24/Creo-Design-Task#readme",
+  "dependencies": {
+    "swiper": "^12.2.0"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.4",
+    "postcss": "^8.5.15",
+    "postcss-pxtorem": "^6.1.0"
+  }
+}

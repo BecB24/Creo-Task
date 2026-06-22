@@ -1,0 +1,8 @@
+.icon {
+  &.icon--arrow {
+    width: 33px;
+  }
+  &.icon--play {
+    width: 45px;
+  }
+}

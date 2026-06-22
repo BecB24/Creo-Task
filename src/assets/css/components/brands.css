@@ -1,0 +1,26 @@
+.brands {
+  & .brands__creo-logo {
+    width: 74px;
+    height: auto;
+  }
+
+  & .brands__review-logo {
+    width: 115px;
+    height: auto;
+  }
+
+  & .brands__print-room-logo {
+    width: 115px;
+    height: auto;
+  }
+
+  & .brands__mercuri-logo {
+    width: 94px;
+    height: auto;
+  }
+
+  & .brands__sod-it-logo {
+    width: 90px;
+    height: auto;
+  }
+}

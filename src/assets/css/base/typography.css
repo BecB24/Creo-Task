@@ -1,0 +1,98 @@
+/* Headings */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+  font-family: var(--ff-secondary);
+  font-weight: 400;
+  font-style: normal;
+}
+
+p {
+  font-weight: 400;
+}
+
+h1 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-h1);
+}
+
+h2 {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+}
+
+h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+}
+
+h4 {
+  font-size: var(--fs-h4);
+  line-height: var(--lh-h4);
+}
+
+h5 {
+  font-size: var(--fs-h5);
+  line-height: var(--lh-h5);
+}
+
+h6 {
+  font-size: var(--fs-h6);
+  line-height: var(--lh-h6);
+}
+
+p {
+  font-size: var(--fs-p);
+  line-height: var(--lh-p);
+}
+
+.small-text {
+  font-family: var(--ff-primary);
+  font-size: var(--fs-small-p);
+  line-height: var(--lh-small-p);
+}
+
+.h1 {
+  font-size: var(--fs-h1);
+  line-height: var(--lh-h1);
+  font-weight: 400;
+}
+
+.h2 {
+  font-size: var(--fs-h2);
+  line-height: var(--lh-h2);
+  font-weight: 400;
+}
+
+.h3 {
+  font-size: var(--fs-h3);
+  line-height: var(--lh-h3);
+  font-weight: 400;
+}
+
+.h4 {
+  font-size: var(--fs-h4);
+  line-height: var(--lh-h4);
+  font-weight: 400;
+}
+
+.h5 {
+  font-size: var(--fs-h5);
+  line-height: var(--lh-h5);
+  font-weight: 400;
+}
+
+.h6 {
+  font-size: var(--fs-h6);
+  line-height: var(--lh-h6);
+  font-weight: 400;
+}

@@ -1,0 +1,22 @@
+.footer-nav {
+  width: 100%;
+
+  & .footer-nav__list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  & .footer-nav__link {
+    color: var(--clr-white);
+    font-size: var(--fs-h6);
+    line-height: var(--lh-h6);
+    text-decoration: none;
+
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: var(--clr-accent);
+    }
+  }
+}

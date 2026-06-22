@@ -1,0 +1,31 @@
+.address {
+  font-family: "sofia-pro", sans-serif;
+  font-style: normal;
+  font-style: normal;
+  max-width: 340px;
+  & .address__title {
+    margin-bottom: 12px;
+    font-size: var(--fs-h6);
+    line-height: var(--lh-h6);
+    font-weight: 400;
+  }
+
+  & .address__address {
+    margin-bottom: 10px;
+    font-style: normal;
+    font-size: var(--fs-small-p);
+    line-height: var(--lh-small-p);
+  }
+
+  & .address__phone {
+    display: inline-block;
+    color: var(--clr-white);
+    white-space: nowrap;
+    text-decoration: underline;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: var(--clr-accent);
+    }
+  }
+}

@@ -1,0 +1,50 @@
+:root {
+  /* Colours */
+  --clr-black: #000000;
+  --clr-white: #ffffff;
+  --clr-accent: #13a4a7;
+  --clr-grey: #868686;
+
+  /* Typography */
+  --ff-primary: "canada-type-gibson", sans-serif;
+  --ff-secondary: "sofia-pro", sans-serif; /* Creo Sans Replacement */
+  --ff-btn_text: "poppins", sans-serif;
+
+  --fs-h1: 65px;
+  --lh-h1: 85px;
+
+  --fs-h2: 55px;
+  --lh-h2: 85px;
+
+  --fs-h3: 45px;
+  --lh-h3: 60px;
+
+  --fs-h4: 35px;
+  --lh-h4: 50px;
+
+  --fs-h5: 25px;
+  --lh-h5: 34px;
+
+  --fs-h6: 20px;
+  --lh-h6: 34px;
+
+  --fs-p: 18px;
+  --lh-p: 25px;
+
+  --fs-small-p: 18px;
+  --lh-small-p: 25px;
+
+  --fs-link: 24px;
+  --lh-link: 34px;
+
+  --fs-small-link: 18px;
+  --lh-small-link: 25px;
+
+  --fs-footer-link: 15px;
+  --lh-footer-link: 25px;
+
+  /* Spacing */
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 30px;
+}

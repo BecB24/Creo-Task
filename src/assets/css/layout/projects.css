@@ -1,0 +1,16 @@
+.projects {
+  padding-bottom: 80px;
+  overflow: hidden;
+  & .projects__cards {
+    margin-left: 30px;
+  }
+  & .projects-title {
+    display: flex;
+    align-items: flex-end;
+    flex-direction: row;
+    justify-content: space-between;
+    margin-bottom: 40px;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+}

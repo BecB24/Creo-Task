@@ -1,0 +1,18 @@
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 2;
+  padding: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  & .header__logo {
+    width: 140px;
+    svg {
+      width: 100%;
+      height: auto;
+    }
+  }
+}

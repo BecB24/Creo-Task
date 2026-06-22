@@ -1,0 +1,141 @@
+.footer {
+  background: #171717;
+  color: var(--clr-white);
+  padding: 50px 0 0 0;
+
+  & .footer__container {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 60px;
+  }
+
+  & .footer__brand {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  & .footer__logo {
+    width: 180px;
+    height: auto;
+    margin-bottom: 40px;
+  }
+
+  & .footer__intro {
+    max-width: 390px;
+  }
+
+  & .footer__title {
+    margin-bottom: 10px;
+  }
+
+  & .footer__contact {
+    display: grid;
+    gap: 35px;
+  }
+}
+
+.footer-group {
+  background: var(--clr-black);
+  color: var(--clr-white);
+  padding: 50px 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.footer-group__sod-logo {
+  width: 63px;
+  height: 63px;
+  margin-bottom: 20px;
+}
+
+.footer-group__text {
+  font-size: var(--fs-small-p);
+  line-height: var(--lh-small-p);
+  color: var(--clr-white);
+  margin-bottom: 50px;
+}
+
+.footer-group__brands {
+  ul {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 31px;
+  }
+}
+
+.footer-legal {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 10px;
+  margin-bottom: 50px;
+
+  & .footer-legal__nav ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  & .footer-legal__item {
+    color: var(--clr-grey);
+    font-size: var(--fs-footer-link);
+    line-height: var(--lh-footer-link);
+    position: relative;
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -4px;
+      width: 100%;
+      height: 1px;
+      background: var(--clr-grey);
+    }
+    &:hover {
+      color: var(--clr-accent);
+      &::before {
+        background: var(--clr-accent);
+      }
+    }
+  }
+
+  & .footer-legal__copyright {
+    font-size: var(--fs-footer-link);
+    line-height: var(--lh-footer-link);
+    color: var(--clr-grey);
+  }
+}
+
+@media (min-width: 768px) {
+  .footer {
+    & .footer__container {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr 1.4fr;
+      gap: 80px;
+      align-items: start;
+    }
+
+    .footer-group__brands ul {
+      flex-direction: row;
+      justify-content: center;
+    }
+  }
+  .footer__legal {
+    grid-column: 1 / -1;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    & .footer-legal__nav ul {
+      flex-direction: row;
+      gap: 24px;
+      margin-bottom: 24px;
+    }
+  }
+}
