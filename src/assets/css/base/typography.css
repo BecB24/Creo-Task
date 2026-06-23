@@ -1,3 +1,13 @@
+/* Fonts */
+@font-face {
+  font-family: "creo_sans_testregular";
+  src:
+    url("../../fonts/creosansregular-webfont.woff2") format("woff2"),
+    url("../../fonts/creosansregular-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
 /* Headings */
 h1,
 h2,
